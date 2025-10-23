@@ -10,6 +10,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Custom Soul Hair Salon Colors */
+  --color-primary: #507D62;
+  --color-primary-shade: #40644e;
+  --color-primary-light: #85a491;
+  --color-primary-tint: #dce5e0;
+  --color-accent: #F5B7BA;
+  --color-grey: #555;
+  --color-grey-dark: #333;
 }
 
 @media (prefers-color-scheme: dark) {
